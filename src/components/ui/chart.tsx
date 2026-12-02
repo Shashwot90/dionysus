@@ -64,6 +64,7 @@ const ChartContainer = React.forwardRef<
       >
         <ChartStyle id={chartId} config={config} />
                 <RechartsPrimitive.ResponsiveContainer>
+                  
           {children}
         </RechartsPrimitive.ResponsiveContainer>
       </div>
