@@ -66,7 +66,7 @@ const ChartContainer = React.forwardRef<
                 <RechartsPrimitive.ResponsiveContainer>
                   
           {children}
-        </RechartsPrimitive.ResponsiveContainer>
+                  </RechartsPrimitive.ResponsiveContainer>
       </div>
     </ChartContext.Provider>
   )
